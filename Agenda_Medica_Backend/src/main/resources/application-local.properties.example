@@ -1,0 +1,14 @@
+# ==========================================
+# CONFIGURACIÓN LOCAL (renombrar a application-local.properties)
+# ==========================================
+# Este archivo se activa con: --spring.profiles.active=local
+# Contiene credenciales que NO deben subirse al repositorio.
+
+spring.datasource.url=jdbc:postgresql://localhost:5432/agendamedica
+spring.datasource.username=postgres
+spring.datasource.password=cambia-esta-clave
+
+jwt.secret=ReemplazaEstaClavePorUnaDeAlMenos32Caracteres123!
+jwt.expiration=86400000
+
+server.port=8081
